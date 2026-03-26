@@ -1,0 +1,86 @@
+* {
+    font-family: 'Inter';
+}
+
+:root {
+    /* Text colors */
+    --color-text-primary: #1f1f1f;
+    --color-text-secondary: #1e2633;
+    --color-text-tertiary: #333;
+    --color-text-white: #ffffff;
+    --color-text-highlight: #2680eb;
+    --color-text-gray: #6a727d;
+    --color-text-opacity: #b2b2b2;
+    
+    /* Background colors */
+    --color-bg-white: #ffffff;
+    --color-bg-light: #f2f2f2;
+    --color-bg-table-header: #f9fafb;
+    --color-bg-tooltip: #4d4d4d;
+    --color-bg-button-ai: #e0e0e0;
+    --color-bg-transparent: rgba(0, 0, 0, 0);
+    --color-bg-gray: #e2efff;
+    --color-bg-scrollbar: #d6d6d6;
+    --color-bg-table-footer: #f5f5f5;
+    --color-bg-overlay: rgba(0, 0, 0, 0.45);
+    --color-bg-formcontrol-disabled: #f4f4f4;
+    
+    /* Border colors */
+    --color-border-default: #e0e0e0;
+    --color-border-table: #ddd;
+    --color-border-table-opacity: #dddddd82;
+    --color-border-button-divider: rgba(0, 0, 0, 0.176);
+    --color-border-highlight: #2680eb;
+    --color-border-form-control: #dddde4;
+    
+    /* Button colors */
+    --color-button-primary: #2680eb;
+    --color-button-primary-hover: #4097ff;
+    --color-button-link: #1d4ed8;
+    
+    /* Icon colors */
+    --color-icon-default: #65696e;
+    --color-icon-secondary: #7a8188;
+    --color-icon-sidebar: #c5ccd5;
+    --color-icon-dropdown: #212121;
+    
+    /* State colors */
+    --color-hover-light: #e1eeff;
+    --color-hover-sidebar: rgba(255, 255, 255, 0.199);
+    
+    /* Badge colors */
+    --color-badge-error: #f04438;
+    --color-badge-alert: red;
+    
+    /* Sidebar colors */
+    --color-sidebar-text: #c5ccd5;
+    --color-sidebar-active: #2680eb;
+}
+
+
+th, td {
+    height: 48px;
+    padding: 8px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    box-sizing: border-box;
+}
+
+.cursor-pointer:hover {
+    cursor: pointer;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--color-bg-scrollbar);
+    border-radius: 4px;
+}
